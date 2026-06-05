@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-beige: #FDFBF7;
+  --color-brand-gold: #C2A878;
+  --color-brand-gold-dark: #A88F61;
+  --color-brand-charcoal: #2C3E50;
+  --color-brand-text: #4A5568;
+  --color-brand-soft: #F4EBE1;
+  --color-brand-accent: #E5CBA1;
+  
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: var(--color-brand-beige);
+  --foreground: var(--color-brand-charcoal);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
